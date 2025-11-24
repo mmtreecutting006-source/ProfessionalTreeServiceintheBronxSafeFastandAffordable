@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Discounted Tree Cutting and Removal Company — Tree Service Bronx</title>
+  <meta name="description" content="Discounted Tree Cutting and Removal Company - Professional Tree Service Bronx. Tree Cutting Bronx, Tree Removal Bronx, Bronx Tree Service. Call 347-344-5287 to book." />
+  <style>
+    :root{
+      --blue-link: #0000EE;
+      --page-max: 1100px;
+      --accent: #0b63d7;
+      --muted: #666;
+      --gap: 18px;
+      --radius: 12px;
+      --nav-height: 72px;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    /* Page reset */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:#fff;
+      color:#000;
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+      padding-top: var(--nav-height);
+    }
+
+    /* Top bar / fixed header */
+    header{
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      height:var(--nav-height);
+      background:rgba(255,255,255,0.98);
+      border-bottom:1px solid #eee;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index:999;
+      backdrop-filter: blur(4px);
+    }
+    .container{
+      width:100%;
+      max-width:var(--page-max);
+      padding:0 20px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      justify-content:space-between;
+    }
+    .logo {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo img{
+      height:48px;
+      width:48px;
+      object-fit:contain;
+      border-radius:8px;
+      background:linear-gradient(135deg,#e9f0ff,#ffffff);
+      border:1px solid #e6eefc;
+    }
+    .brand{
+      font-weight:700;
+      font-size:16px;
+      letter-spacing:0.2px;
+    }
+    nav a{
+      margin-left:14px;
+      text-decoration:underline;
+      color:var(--blue-link);
+      font-weight:600;
+    }
+    /* Main content */
+    main{
+      max-width:var(--page-max);
+      margin:28px auto;
+      padding:22px;
+    }
+
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:18px;
+      align-items:center;
+      padding:26px;
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.04);
+      background:linear-gradient(180deg,#ffffff,#fbfdff);
+    }
+    .hero h1{
+      margin:0 0 6px 0;
+      font-size:28px;
+      line-height:1.05;
+    }
+    .hero p.lead{
+      margin:0;
+      color:var(--muted);
+      font-size:15px;
+    }
+
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:22px;
+      margin-top:18px;
+    }
+
+    section.card{
+      background:#fff;
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(12,20,40,0.03);
+    }
+
+    h2{margin-top:0;font-size:20px}
+    h3{margin:8px 0;font-size:16px}
+    p{margin:0 0 12px 0}
+    ul{margin:0 0 12px 20px}
+
+    .contact-box{
+      position:sticky;
+      top:calc(var(--nav-height) + 16px);
+      padding:18px;
+      border-radius:10px;
+      border:1px solid #eef4ff;
+      background:linear-gradient(180deg,#f8fbff,#ffffff);
+    }
+    .phone{
+      display:block;
+      font-size:20px;
+      font-weight:700;
+      margin-bottom:8px;
+      color:#000;
+      text-decoration:underline;
+    }
+    .cta{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 14px;
+      border-radius:8px;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    /* Map and embeds */
+    .map{
+      width:100%;
+      height:260px;
+      border-radius:10px;
+      overflow:hidden;
+      border:1px solid #e9f2ff;
+    }
+
+    /* services list */
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:12px;
+      margin-top:12px;
+    }
+    .service{
+      padding:12px;
+      border-radius:10px;
+      border:1px solid #f0f6ff;
+      background:#fff;
+    }
+    .service strong{display:block;margin-bottom:6px}
+
+    footer{
+      margin-top:28px;
+      padding:18px;
+      text-align:center;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    /* Social icons */
+    .socials{display:flex;gap:10px;justify-content:center;margin-top:12px}
+    .socials a{
+      display:inline-flex;
+      width:40px;height:40px;border-radius:8px;align-items:center;justify-content:center;
+      border:1px solid #e8eefc;background:#fff;text-decoration:none;
+    }
+
+    /* Responsive */
+    @media (max-width:900px){
+      .two-col{grid-template-columns:1fr}
+      .hero{padding:18px}
+    }
+    /* Links style override (all links blue + underline) */
+    a { color: var(--blue-link); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" role="banner">
+      <!-- Fixed logo. If you have a logo URL, replace the src below with it. -->
+      <img src="https://www.mmtreecutting.com/images/logo.png" alt="Discounted Tree Cutting and Removal Company Logo">
+       
+        <div>
+         
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#map">Map</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="hero card" role="main">
+      <h1>Professional Tree Service in the Bronx — Safe, Fast, and Affordable</h1>
+      <p class="lead">You deserve a clean yard and safe property. <a href="http://www.mmtreecutting.com/"><b>Discounted Tree Cutting and Removal Company</b></a> delivers expert <a href="https://www.google.com/maps?cid=10204335931710470983"><b>Tree Service Bronx</b></a> residents trust: <a href="http://www.mmtreecutting.com/"><b>tree cutting</b></a>, <a href="https://www.google.com/maps?cid=10204335931710470983"><b>tree removal</b></a>, and <a href="http://www.mmtreecutting.com/"><b>precision trimming</b></a> that protects your landscape and your schedule.</p>
+      
+                 <img src="https://nypclinic.com/wp-content/uploads/2022/11/MicrosoftTeams-image-14.jpg" alt="texting" width="100%">
+
+      <div class="two-col">
+        <section class="card" id="services" aria-labelledby="services-title">
+          <h2 id="services-title">Our Bronx Tree Services (clear, reliable, and safe)</h2>
+
+          <p>We serve homeowners, property managers, and businesses across Bronx, NY. Our crew focuses on safety and quality while keeping your cost reasonable. When you choose us, you get:</p>
+
+          <ul>
+            <li><strong>Tree Cutting Bronx</strong> — precise canopy reduction and hazardous limb removal to protect your property.</li>
+            <li><strong>Tree Removal Bronx</strong> — complete removal of dead, diseased, or unwanted trees with full cleanup.</li>
+            <li><strong>Tree Trimming & Pruning</strong> — improve tree health and curb appeal while removing weak branches.</li>
+            <li><strong>Stump Grinding</strong> — remove trip hazards and free space for new landscaping.</li>
+            <li><strong>Emergency Tree Service</strong> — fast response after storms or accidents to secure your site.</li>
+          </ul>
+          
+                     <img src="https://www.mmtreecutting.com/images/home_page4/home_slider_img3.jpg" alt="texting" width="100%">
+
+          <h3>Why choose our Bronx Tree Service?</h3>
+          <ul>
+            <li>Licensed and insured crew that follows safety best practices.</li>
+            <li>Transparent, itemized estimates so you know what you pay.</li>
+            <li>Modern equipment to finish jobs faster with less impact on your lawn.</li>
+            <li>Clean site policy: we haul away debris and chip where possible for mulch reuse.</li>
+          </ul>
+
+          <div style="margin-top:10px;">
+            <h3>Typical work process (what you can expect)</h3>
+            <ul>
+              <li>We visit your property, assess trees, and give a clear written estimate.</li>
+              <li>We schedule a day and arrive with the right crew and equipment.</li>
+              <li>We perform the job safely, remove debris, grind stumps if requested, and inspect the site with you.</li>
+            </ul>
+          </div>
+
+          <h3>Examples of common projects</h3>
+          <ul>
+            <li>Remove a 40-foot dead maple at a rowhouse backyard.</li>
+            <li>Trim overgrown street-facing trees to restore visibility and safety.</li>
+            <li>Grind 3 stumps and clear brush for a new patio install.</li>
+          </ul>
+        </section>
+
+        <aside class="contact-box" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Book Tree Service in Bronx</h2>
+          <a class="phone" href="tel:3473445287">Call: 347-344-5287</a>
+          <p style="margin:0">Request a free on-site estimate or book online at <a href="http://www.mmtreecutting.com/" target="_blank" rel="noopener">mmmtreecutting.com</a>.</p>
+          <a class="cta" href="http://www.mmtreecutting.com/" target="_blank" rel="noopener">Book Your Service</a>
+
+          <div style="margin-top:14px">
+            <strong>Service area:</strong>
+            <p style="margin:6px 0 0 0">Bronx, NY (including neighborhoods across the borough). We respond quickly to local calls.</p>
+          </div>
+
+          <div style="margin-top:12px">
+            
+      <section class="card" id="about" aria-labelledby="about-title" style="margin-top:18px;">
+        <h2 id="about-title">About Discounted Tree Cutting and Removal Company</h2>
+
+        <p>We focus on high-quality Bronx Tree Removal and affordable Tree Cutting Bronx homeowners rely on. Our team communicates clearly so you know the timeline, cost, and cleanup plan before work begins. You stay in control; we handle the heavy lifting.</p>
+
+        <h3>What sets our Tree Trimming Company apart</h3>
+        <ul>
+          <li>We prioritize your safety and property protection.</li>
+          <li>We provide straightforward written quotes — no surprises.</li>
+          <li>We respect your schedule and finish on time whenever possible.</li>
+        </ul>
+
+        <h3>Service guarantees</h3>
+        <ul>
+          <li>We inspect each job site and remove hazards safely.</li>
+          <li>We remove all cut wood and branches unless you request chipping for mulch.</li>
+          <li>We grind stumps to leave your yard ready for landscaping.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:18px;">
+        <h2>Transparent Pricing Examples</h2>
+        <p>Below are typical, example price ranges you may see. Each job varies by tree size, location, and access. We will always provide a written estimate before work:</p>
+
+        <ul>
+          <li><strong>Small tree trimming (single small tree):</strong> typical range $150 - $350.</li>
+          <li><strong>Medium tree pruning:</strong> typical range $350 - $850.</li>
+          <li><strong>Full tree removal (medium):</strong> typical range $600 - $1,500.</li>
+          <li><strong>Large tree removal (hard access):</strong> price depends on complexity — we assess and quote.</li>
+        </ul>
+
+        <p>These examples help you plan. Contact us for a free site visit to get a precise estimate for your property.</p>
+      </section>
+
+      <section class="card" style="margin-top:18px;">
+        <h2>Service Area Map</h2>
+        <div id="map" class="map">
+          <!-- Google Maps embed - points to the business address -->
+          <iframe
+            title="Map to Discounted Tree Cutting and Removal Company"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3017.0547394730575!2d-73.84719!3d40.87067289999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa8f55807de83ea79%3A0x8d9d15770a5b7b47!2sDiscounted%20Tree%20Cutting%20and%20Removal%20Company!5e0!3m2!1sen!2s!4v1763977899232!5m2!1sen!2s"
+            width="100%" height="100%" frameborder="0" style="border:0" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <p style="margin-top:10px">Address: 1334 E Gun Hill Rd # 2, Bronx, NY 10469</p>
+      </section>
+
+      <section class="card" style="margin-top:18px;">
+        <h2>Customer-first approach</h2>
+        <p>You get a single point of contact. We keep you up to date from estimate to final cleanup. Expect professional behavior, clear communication, and a tidy site when we finish.</p>
+
+        <h3>What you can prepare before we arrive</h3>
+        <ul>
+          <li>Clear any vehicles near the work area if possible.</li>
+          <li>Note buried irrigation lines or shallow utilities and tell our crew.</li>
+          <li>Mark any sensitive plants you want to protect.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:18px;">
+        <h2>Integrations & Resources</h2>
+        <p>We recommend scheduling routine trimming every 3–5 years for mature shade trees. Routine care reduces risk and extends tree life. Ask us for a maintenance plan tailored to your landscape.</p>
+
+        <!-- User requested Blogger embed -->
+        <h3 style="margin-top:12px">Our Blog</h3>
+        <div style="border-radius:10px;overflow:hidden;border:1px solid #eef4ff;">
+          <iframe src="https://treecuttingdiscounted.blogspot.com/p/home.html" width="100%" height="360" frameborder="0" style="display:block"></iframe>
+        </div>
+      </section>
+
+      <footer>
+        <div>
+          <strong>Discounted Tree Cutting and Removal Company</strong><br>
+          1334 E Gun Hill Rd # 2, Bronx, NY 10469 • <a href="tel:3473445287">347-344-5287</a> • <a href="http://www.mmtreecutting.com/" target="_blank" rel="noopener">mmmtreecutting.com</a>
+        </div>
+
+        <div style="margin-top:8px;color:var(--muted)">
+          You can book an on-site estimate or call us now. We handle Tree Service Bronx, Tree Cutting Bronx, Tree Removal Bronx, Bronx Tree Service, and Bronx Tree Removal with precision and care.
+        </div>
+
+        <div class="socials" style="margin-top:12px">
+          <a href="http://www.mmtreecutting.com/" aria-label="Website">Website</a>
+          <a href="tel:3473445287" aria-label="Phone">Call</a>
+        </div>
+
+        <p style="margin-top:12px;color:var(--muted);font-size:13px">© <span id="year"></span> Discounted Tree Cutting and Removal Company — All rights reserved.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
